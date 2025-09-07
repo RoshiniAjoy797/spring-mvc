@@ -41,7 +41,7 @@ Spring offers for multipart (file upload) support in web applications
 
 - `uploadFile.jsp` — Upload form  
 - `fileUploadView.jsp` — Display uploaded files + form data  
-- `uploadError.jsp` — Upload errors
+
 
 ## Config
 
@@ -81,3 +81,4 @@ Spring offers for multipart (file upload) support in web applications
 ## URL 
 
 http://localhost:8080/spring-mvc-file-upload/
+
